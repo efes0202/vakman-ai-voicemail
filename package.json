@@ -1,0 +1,11 @@
+{
+  "name": "vakman-ai-voicemail",
+  "private": true,
+  "description": "VakmanAI demo — AI-voicemail en backoffice voor zelfstandige vakmensen",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --test tests/engine.test.js",
+    "test:ui": "node --test tests/ui-flows.test.js",
+    "test:all": "node --test tests/engine.test.js tests/ui-flows.test.js"
+  }
+}
