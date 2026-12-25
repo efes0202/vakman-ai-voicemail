@@ -33,3 +33,5 @@ npm test
 ## GitHub Pages
 
 `.github/workflows/pages.yml` publiceert `main` via `actions/configure-pages`, `actions/upload-pages-artifact` en `actions/deploy-pages`.
+
+Eenmalig in de repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Daarna rolt elke push naar `main` uit naar de live URL.
